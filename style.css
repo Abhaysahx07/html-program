@@ -1,0 +1,21 @@
+header
+{
+  color:red;
+  border:10px solid pink;
+  padding:10px; 
+  margin:5px;
+}
+main
+{
+  color:darkgreen;
+  border:15px solid black;
+  padding:10px;
+  marging:5px;
+}
+footer
+{
+  color:red;
+  border:10px solid red;
+  padding:10px;
+  margin:5px;
+}

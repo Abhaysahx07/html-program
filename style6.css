@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* 1. Header */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: rgb(238, 12, 12);
+    border: 2px solid black;
+    padding: 15px 20px;
+}
+
+/* 2. Navigation */
+.main-nav {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+
+    border: 1px solid blue;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: black;
+}
+
+/* 3. Middle Section */
+.layout-container {
+    display: flex;
+    flex-direction: row;
+
+    border: 2px solid rgb(159, 246, 18);
+    min-height: 400px;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    flex-shrink: 0;
+
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 15px;
+}
+
+/* Content Area */
+.content-area {
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    flex-flow: row wrap;
+    gap: 15px;
+
+    background-color: lightgray;
+    border: 2px solid rgb(15, 15, 226);
+    padding: 15px;
+    align-content: flex-start;
+}
+
+/* 4. Standard Cards */
+.card {
+    flex: 1 1 200px;
+
+    background-color: white;
+    border: 2px solid black;
+    padding: 20px;
+}
+
+/* 5. Featured Card */
+.card-featured {
+    flex: 1 1 100%;
+}
+
+/* 6. Footer */
+.bottom-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: lightgreen;
+    border: 2px solid darkgreen;
+    min-height: 80px;
+    padding: 15px;
+}
